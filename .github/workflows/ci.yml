@@ -36,4 +36,4 @@ jobs:
       run: mvn test -B -ntp --file pom.xml
 
     - name: Upload to Codecov
-      uses: codecov/codecov-action@v2
+      uses: codecov/codecov-action@v7
